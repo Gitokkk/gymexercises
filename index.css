@@ -71,6 +71,8 @@ body{
 .buttontricepday,.buttonbicepday,.buttonlegday,.buttonshoulderday{
     background-color: gold;
     color: black;
+    width: 100px;
+    height: 50px;
 }
 .days{
     background-color: black;
@@ -80,4 +82,10 @@ body{
     padding: 6px;
     align-items: center;
 }
-
+.homebutton{
+    padding: 10px;
+    background-color: black;
+    color: gold;
+    font-weight: bolder;
+    margin-top: 20px;
+}
