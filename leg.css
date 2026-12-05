@@ -1,0 +1,26 @@
+body{
+    background-color: palegoldenrod;
+    align-items: center;
+}
+h1{
+text-align: center;
+background-color: black;
+color: gold;
+padding: 10px;
+border-radius: 10px;
+}
+.warmup{
+    color: gold;
+    background-color: black;
+}
+.cycle,.legswing,.lunges,.squats{
+    color: gold;
+    background-color: black;
+    padding: 10px;
+}
+iframe {
+    max-width: 100%;
+    height: auto;
+    aspect-ratio: 1041 / 586;
+    border-radius: 8px;
+}
