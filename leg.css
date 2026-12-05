@@ -9,16 +9,19 @@ color: gold;
 padding: 10px;
 border-radius: 10px;
 }
-.warmup{
+.warmup,.workout{
     color: gold;
     background-color: black;
+    padding: 10px;
+    margin-top: 10px;
 }
-.cycle,.legswing,.lunges,.squats{
+.cycle,.legswing,.lunges,.squats,.extension,.smith,.curls,.press,.raises{
     color: gold;
     background-color: black;
     padding: 10px;
 }
 iframe {
+    margin-top: 10px;
     max-width: 100%;
     height: auto;
     aspect-ratio: 1041 / 586;
