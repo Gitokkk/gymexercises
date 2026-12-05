@@ -1,0 +1,32 @@
+iframe {
+    margin-top: 10px;
+    max-width: 100%;
+    height: auto;
+    aspect-ratio: 1041 / 586;
+    border-radius: 8px;
+}
+h1{
+    color: gold;
+    text-align: center;
+    align-items: center;
+    font-weight: bolder;
+    background-color: black;
+    width:fit-content;
+    padding: 10px;
+    border-radius: 10px;
+}
+body{
+    background-color: palegoldenrod;
+    align-items: center;
+}
+.warmup,.workout{
+    color: gold;
+    background-color: black;
+    padding: 10px;
+    margin-top: 10px;
+}
+.treadmill,.circles,.pole,.curls,.hcurls,.pulldown,.shrugs,.rows,.pcurls,.chair{
+    color: gold;
+    background-color: black;
+    padding: 10px;
+}
